@@ -24,7 +24,7 @@ def load_questions_for_year(file_path, year):
 
 st.title("📘 Year-Based Quiz App")
 
-file_path = "quiz.xlsx"   # your Excel file
+file_path = "./quiz.xlsx"   # your Excel file
 
 # 1. Load available years
 try:
